@@ -1,0 +1,21 @@
+*{
+    background-color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+}
+.tituloprincipal{
+    text-align: center;
+}
+.usuario{
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+}
+.imagenmiedo{
+    text-align: center;
+}
+.headerprincipal{
+    display: flex;
+    justify-content:center;
+}
